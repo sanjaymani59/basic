@@ -181,7 +181,7 @@ print(miss) """
 
 # 1. Check Whether Two Strings Are Anagrams
 
-a='listen'
+""" a='listen'
 b='silent'
 if sorted(a)==sorted(b):
     print("Anagram")
@@ -195,4 +195,14 @@ b=[45,65,34,23]
 
 for num in a:
     if num in b:
-        print(num)
+        print(num) """
+
+# 3. Sort a List Without Using sort()
+
+a=[2,3,5,3,5]
+
+for i in range(len(a)):
+    for j in range(i+1,len(a)):
+        if a[i]>a[j]:
+            a[i],a[j] = a[j],a[i]
+print(a,end=" ")
