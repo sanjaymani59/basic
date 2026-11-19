@@ -199,10 +199,18 @@ for num in a:
 
 # 3. Sort a List Without Using sort()
 
-a=[2,3,5,3,5]
+""" a=[2,3,5,3,5]
 
 for i in range(len(a)):
     for j in range(i+1,len(a)):
         if a[i]>a[j]:
             a[i],a[j] = a[j],a[i]
-print(a,end=" ")
+print(a,end=" ") """
+
+# 4. Find GCD of Two Numbers
+
+a=12
+b=18
+while b:
+    a,b=b,a%b
+print("gcd:",a)
