@@ -209,8 +209,16 @@ print(a,end=" ") """
 
 # 4. Find GCD of Two Numbers
 
-a=12
+""" a=12
 b=18
 while b:
     a,b=b,a%b
-print("gcd:",a)
+print("gcd:",a) """
+
+# 15. Find the Intersection of Two Lists Without Duplicates
+
+a=[3,3,3,3,3,3,45,6,]
+b=[3,5,6,3,2,2,]
+
+result=list(set(a)&set(b))
+print(sorted(result))
