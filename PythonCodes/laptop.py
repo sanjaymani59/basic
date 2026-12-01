@@ -21,3 +21,5 @@ dell.processor="16gb"
 
 hp.display()
 dell.display()
+dell.display()
+hp.display()
