@@ -222,3 +222,5 @@ b=[3,5,6,3,2,2,]
 
 result=list(set(a)&set(b))
 print(sorted(result))
+
+print(sorted(result,"heloooo"))
