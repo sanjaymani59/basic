@@ -224,3 +224,4 @@ result=list(set(a)&set(b))
 print(sorted(result))
 
 print(sorted(result,"heloooo"))
+print(sorted(result,"today is hello"))
